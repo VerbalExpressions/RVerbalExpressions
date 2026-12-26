@@ -328,6 +328,8 @@ rx_any_of <- function(.data = NULL, value) {
 #' \code{perl = TRUE} is required. For example, if you were to look for the
 #' letter \emph{q} but not the letter \emph{u} you might translate this to,
 #' "find the letter q everytime the letter u does \emph{not} come after it".
+#' See also the more descriptive functions \code{\link{rx_avoid_prefix}()} and
+#' \code{\link{rx_avoid_suffix}()}.
 #'
 #' @param .data Expression to append, typically pulled from the pipe \code{\%>\%}
 #' @param value Value to ensure absence of

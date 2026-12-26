@@ -17,6 +17,8 @@ value given does not follow the previous verbal expression,
 \code{perl = TRUE} is required. For example, if you were to look for the
 letter \emph{q} but not the letter \emph{u} you might translate this to,
 "find the letter q everytime the letter u does \emph{not} come after it".
+See also the more descriptive functions \code{\link{rx_avoid_prefix}()} and
+\code{\link{rx_avoid_suffix}()}.
 }
 \examples{
 rx_not(value = "FEB-28")
